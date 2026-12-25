@@ -1,0 +1,9 @@
+{
+  "name": "gop-y-video",
+  "version": "1.0.0",
+  "description": "Góp ý video ngay trên máy: ghi chú đúng từng khung, vẽ lên hình, xuất marker cho Premiere Pro, DaVinci Resolve và CapCut. Không tải video lên đâu cả.",
+  "license": "MIT",
+  "private": true,
+  "scripts": { "test": "node --test", "build": "node build.mjs" },
+  "devDependencies": { "jsdom": "^27.0.0" }
+}
