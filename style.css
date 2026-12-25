@@ -9,7 +9,7 @@
 }
 @supports (height:100dvh){:root{--app-h:100dvh}}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--table);color:var(--ink);font:400 15px/1.5 var(--ui);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
 [hidden]{display:none!important}
 h1,h2,h3,p,ol,dl,dd,fieldset{margin:0;padding:0;border:0}
@@ -205,4 +205,6 @@ input[type=checkbox]:checked{border-color:var(--ink);background-color:var(--ink)
 }
 @media (max-width:1023px) and (max-height:520px){.desk{position:static}.well{height:70vh}}
 @media (max-width:400px){.bar-act .btn{padding:0 8px;font-size:13.5px}.mark{font-size:18px}}
+@media (max-width:379px){.deck{padding:6px 8px 0;gap:4px}.tc output{font-size:21px}.key{width:42px}.ring{left:-6px;width:calc(100% + 12px)}}
+@media (max-width:339px){.tc output{font-size:18px}.key{width:38px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

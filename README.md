@@ -2,6 +2,12 @@
 
 Xem video ngay trên máy, ghi chú đúng từng khung hình, rồi đưa ghi chú đó thành marker trong phần mềm dựng. Video không gửi đi đâu.
 
+![Màn hình Góp ý video với video mẫu](docs/man-hinh.jpg)
+
+Trên điện thoại:
+
+<img src="docs/dien-thoai.jpg" width="300" alt="Trên điện thoại">
+
 ## Làm được gì
 
 - Khách mở video, bấm N (hoặc nút đỏ) tại chỗ cần nói. Video dừng, khách viết vài chữ hoặc vẽ thẳng lên hình.
